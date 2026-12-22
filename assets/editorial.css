@@ -1,4 +1,4 @@
-/* MedCUA research family — presentation pages only. Questionnaire assets are independent. */
+/* MedWorkX research family — presentation pages only. Questionnaire assets are independent. */
 :root {
   --paper: #fff;
   --paper-2: #f4f7fa;
@@ -71,10 +71,10 @@ main p { text-wrap: pretty; }
 .glass-nav nav a:hover { color: var(--ink); background: transparent; }
 .glass-nav nav a[aria-current="page"] { color: var(--ink); font-weight: 600; }
 .glass-nav nav a[aria-current="page"]::after { left: 9px; right: 9px; bottom: 3px; background: var(--accent); }
-.glass-nav nav a[href="/MedCUA/contribute/"] {
+.glass-nav nav a[href="https://medworkx.org/contribute/"] {
   margin-left: 3px; background: transparent; border: 0; color: var(--accent-600); font-weight: 550;
 }
-.glass-nav nav a[href="/MedCUA/contribute/"]:hover { color: var(--ink); background: transparent; }
+.glass-nav nav a[href="https://medworkx.org/contribute/"]:hover { color: var(--ink); background: transparent; }
 .glass-nav > .shell > div a:not(.medcua-mobile-link) {
   min-height: 40px; border-radius: 6px; padding: 8px 12px; font-size: 13px; font-weight: 500;
 }

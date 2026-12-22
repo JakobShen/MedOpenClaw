@@ -1,4 +1,4 @@
-/* MedOpenClaw theme layer: matches the MedCUA site (https://jakobshen.github.io/MedCUA/).
+/* MedOpenClaw theme layer: matches the MedWorkX site (https://medworkx.org/).
    Light pages, slate text, a teal accent and self-hosted Geist type (SIL OFL 1.1, see fonts/).
    It restyles the utility classes of the Astro build, so the page HTML stays unchanged. */
 
@@ -45,7 +45,7 @@ body {
 .shell { width: min(var(--page-width), calc(100% - 80px)); margin-inline: auto; }
 .focus-ring:focus-visible { outline-color: var(--accent); }
 
-/* Utility colours from the Astro build, mapped to the MedCUA palette */
+/* Utility colours from the Astro build, mapped to the MedWorkX palette */
 .bg-ink { background-color: var(--deep); }
 .bg-surface { background-color: var(--paper-2); }
 .bg-teal-soft, .hover\:bg-teal-soft:hover { background-color: var(--tint); }
@@ -69,7 +69,7 @@ body {
 .font-bold { font-weight: 600; }
 .text-2xl.font-black, .text-3xl.font-black, .text-4xl.font-black { letter-spacing: -.025em; }
 
-/* ---------- "Part of MedCUA" bar ---------- */
+/* ---------- "Part of MedWorkX" bar ---------- */
 .medcua-parent {
   background: var(--paper-2);
   border-bottom: 1px solid var(--line);
@@ -102,10 +102,10 @@ body {
 .glass-nav > .shell > div a:not(.medcua-mobile-link):hover { background: var(--paper-2); border-color: var(--accent-400); color: var(--ink); }
 .glass-nav > .shell > div a.bg-ink { background: var(--deep); border-color: var(--deep); color: #fff; }
 .glass-nav > .shell > div a.bg-ink:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
-.glass-nav nav a[href="/MedCUA/contribute/"], .glass-nav .medcua-mobile-link {
+.glass-nav nav a[href="https://medworkx.org/contribute/"], .glass-nav .medcua-mobile-link {
   margin-left: .35rem; border: 1px solid var(--deep); background: var(--deep); color: #fff; font-weight: 600;
 }
-.glass-nav nav a[href="/MedCUA/contribute/"]:hover,
+.glass-nav nav a[href="https://medworkx.org/contribute/"]:hover,
 .glass-nav .medcua-mobile-link:hover { border-color: var(--accent); background: var(--accent); color: #fff; }
 
 /* ---------- Hero ---------- */
@@ -210,7 +210,7 @@ section.bg-ink p { color: var(--muted); }
   .shell { width: calc(100% - 40px); }
   .glass-nav { position: relative; }
   .glass-nav nav { display: flex; justify-content: flex-start; gap: .1rem .3rem; }
-  .glass-nav nav a[href="/MedCUA/contribute/"] { display: none; }
+  .glass-nav nav a[href="https://medworkx.org/contribute/"] { display: none; }
   .glass-nav nav a { font-size: .85rem; padding: .35rem .55rem; }
   .glass-nav nav a[aria-current="page"]::after { left: .55rem; right: .55rem; bottom: .05rem; }
   .project-hero { padding-top: 2.6rem; }
